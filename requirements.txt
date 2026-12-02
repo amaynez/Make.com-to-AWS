@@ -9,7 +9,7 @@ cloudpickle==2.2.1
 dill==0.3.8
 docker==7.1.0
 filelock==3.16.1
-fsspec==2024.9.0
+fsspec==2026.9.0
 google-api-core==2.19.2
 google-api-python-client==2.145.0
 google-auth==2.34.0
