@@ -8,7 +8,7 @@ charset-normalizer==3.3.2
 cloudpickle==2.2.1
 dill==0.3.8
 docker==7.1.0
-filelock==3.16.1
+filelock==4.3.0
 fsspec==2026.9.0
 google-api-core==2.19.2
 google-api-python-client==2.145.0
@@ -31,7 +31,7 @@ mdurl==0.1.2
 mock==4.0.3
 multiprocess==0.70.16
 numpy==1.26.4
-oauthlib==3.2.2
+oauthlib==4.0.0
 packaging==24.1
 pandas==2.2.3
 pathos==0.3.2
@@ -41,7 +41,7 @@ pluggy==1.5.0
 pox==0.3.4
 ppft==1.7.6.8
 proto-plus==1.24.0
-protobuf==4.25.5
+protobuf==4.25.8
 psutil==6.0.0
 pyasn1==0.6.5
 pyasn1_modules==0.4.1
@@ -65,7 +65,7 @@ s3transfer==0.10.2
 sagemaker==2.232.1
 sagemaker-core==1.0.6
 schema==0.7.7
-setuptools==75.1.0
+setuptools==84.1.0
 six==1.16.0
 smdebug-rulesconfig==1.0.1
 tblib==3.0.0
