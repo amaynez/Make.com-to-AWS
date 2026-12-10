@@ -31,7 +31,7 @@ mdurl==0.1.2
 mock==4.0.3
 multiprocess==0.70.16
 numpy==1.26.4
-oauthlib==4.0.0
+oauthlib==4.0.1
 packaging==24.1
 pandas==2.2.3
 pathos==0.3.2
