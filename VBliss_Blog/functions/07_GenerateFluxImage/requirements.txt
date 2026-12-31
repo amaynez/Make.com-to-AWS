@@ -1,3 +1,4 @@
 boto3
 pillow
 huggingface_hub
+idna==3.22
