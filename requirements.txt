@@ -19,7 +19,7 @@ google-pasta==0.2.0
 googleapis-common-protos==1.65.0
 httplib2==0.32.0
 huggingface-hub==0.25.0
-idna==3.8
+idna==3.22
 importlib-metadata==6.11.0
 iniconfig==2.0.0
 jmespath==1.0.1
